@@ -1,3 +1,5 @@
 belajar menggunakan git
 add digunakan untuk memilih perubahan mana yang akan di commit
 commit digunakan untuk menyimpan snapshot/perubahan ke riwayat
+
+tambah baris baru
