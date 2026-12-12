@@ -8,3 +8,4 @@ Hari ke-3
 -belajar mengenai merge
 
 Hari ke-4 Versi A
+mencoba konflik dari branch a
