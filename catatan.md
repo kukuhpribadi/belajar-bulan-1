@@ -7,5 +7,5 @@ tambah baris baru
 Hari ke-3
 -belajar mengenai merge
 
-Hari ke-4 Versi A
-mencoba konflik dari branch a
+Hari ke-4 versi B
+Konflik dari branch B
