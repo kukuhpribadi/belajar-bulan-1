@@ -7,4 +7,4 @@ tambah baris baru
 Hari ke-3
 -belajar mengenai merge
 
-Hari ke-4 versi B
+Hari ke-4 Versi A
