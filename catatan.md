@@ -10,3 +10,4 @@ Hari ke-3
 Hari ke-4 versi B
 Konflik dari branch B
 baris ff
+baris ff
